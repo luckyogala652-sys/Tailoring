@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moor Stitches</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body class="opacity-0 transition-opacity duration-1000">
+  <header class="header">
+    <div class="container header-containner">
+      <h1 class="moor-stitches">MOOR STITCHES</h1>
+      <nav class="nav">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2 class="hero-title">Custom Tailoring Made For You</h2>
+    <p class="hero-subtitle">Expert craftsmanship and perfect fit tailored to your style and needs.</p>
+    <a href="#contact" class="book-now">Book Now</a>
+  </section>
+
+  <section id="services" class="services">
+    <h3 class="section-title">Our Services</h3>
+    <div class="service-grid">
+      <div class="service-card">
+        <h4 class="service-title">Men's Tailoring</h4>
+        <p>Custom suits, shirts, trousers, and more for men. Perfect fit guaranteed.</p>
+      </div>
+      <div class="service-card">
+        <h4 class="service-title">Women's Tailoring</h4>
+        <p>Dresses, skirts, blouses, and tailored outfits designed for elegance and comfort.</p>
+      </div>
+      <div class="service-card">
+        <h4 class="service-title">Alterations</h4>
+        <p>Professional alterations and repairs to make your clothes fit like new again</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery" id="gallery">
+    <h3 class="section-title">Gallery</h3>
+    <div class="gallery-grid">
+      <img src="/1766360089045.jpeg" alt="Moor Stitches 1" class="image-animate">
+      <img src="/1766360089058.jpeg" alt="Moor Stitches 2" class="image-animate">
+      <img src="/1766360089068.jpeg" alt="Moor Stitches 3" class="image-animate">
+      <img src="/1766360089083.jpg" alt="Moor Stitches 3" class="image-animate">
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h3 class="section-title">Get In Touch</h3>
+    <form class="contact-form" id="contact-form">
+      <label>Name</label>
+      <input type="text" placeholder="Your name" required>
+      <label>Email</label>
+      <input type="mail" placeholder="moorstitches@gmail.com" required>
+      <label>Message</label>
+      <textarea placeholder="Your message here..." rows="4" required></textarea>
+      <button type="submit" class="book-now bg-blue-600 text-white px-4 py-2 rounded hover:bg--blue-700 transition duration-300">Send Message</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 Moor Stitches. All rights reserved</p>
+  </footer>
+
+  <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+  <script>
+    (function(){
+      emailjs.init("");
+    })();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

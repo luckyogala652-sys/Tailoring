@@ -191,6 +191,11 @@ body{
     box-shadow: 0 0 0 3px #c7d2fe;
   }
 
+  .whatsapp{
+    text-align: center;
+    font-size: medium;
+    font-weight: 700;
+  }
   .footer{
     background-color: #1f2937;
     color: white;
